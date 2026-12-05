@@ -56,7 +56,10 @@ predictionWhenUnsure = "..."
 CAMERA_WIDTH = 640           # smaller frames = faster on the shared cloud CPU
 CAMERA_HEIGHT = 480
 CAMERA_FPS = 15
-MEDIAPIPE_MODEL_COMPLEXITY = 0   # 0 (fastest), 1, or 2 (most accurate)
+# Keep this at 1. Only the model for 1 is bundled in the mediapipe package. 0 and 2 try to
+# download their model into site-packages at runtime, which is read-only on Community Cloud
+# (PermissionError).
+MEDIAPIPE_MODEL_COMPLEXITY = 1
 MAX_LIVE_SECONDS = 100       # how long the live chart keeps updating
 CHART_POINTS = 100           # number of samples shown on the live chart
 REP_WINDOW = 200             # number of recent samples searched for new reps
