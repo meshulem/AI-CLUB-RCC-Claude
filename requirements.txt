@@ -2,8 +2,12 @@ streamlit>=1.40
 streamlit-webrtc>=0.60
 av
 twilio
-mediapipe==0.10.14
-opencv-python-headless
+# 0.10.21 is the newest version I know still ships the mp.solutions.pose API this app uses.
+# (Do not use 0.10.14: it is no longer on the package index. Newer 0.10.3x/1.x releases
+#  may have dropped mp.solutions.)
+mediapipe==0.10.21
+# mediapipe installs OpenCV itself, so opencv is intentionally not listed here
+# (libgl1 in packages.txt lets it run without a display).
 numpy<2
 scipy
 pandas
