@@ -21,7 +21,7 @@
 #==================Key Choices==================
 
 # Choose arm ("right" or "left")
-rightOrLeft = "left"
+rightOrLeft = "right"
 
 # Choose model for detecting pose (1=MediaPipe, 2=OpenPose, 3=MoveNet)
 # Only 1 is realistic on Community Cloud (free CPU, ~2.7 GB RAM, 100 MB GitHub file limit).
